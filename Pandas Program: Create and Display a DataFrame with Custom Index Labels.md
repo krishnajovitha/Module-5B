@@ -39,12 +39,8 @@ df = pd.DataFrame(exam_data, index=labels)
 print(df)
 ```
 ## Output
-```
-         name  score  attempts qualify
-a   Anastasia   12.5         1     yes
-b        Dima    9.0         3      no
-c   Katherine   16.5         2     yes
-d       James    NaN         3      no
-```
+
+<img width="1286" height="521" alt="{1C7F3946-322E-492C-B870-55A9D0CAA2BA}" src="https://github.com/user-attachments/assets/e79aaa55-ee4e-49c0-bafc-8e340b458766" />
+
 ## Result
 A Pandas DataFrame is successfully created from the dictionary with custom index labels a, b, c, and d.
