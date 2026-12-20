@@ -31,17 +31,10 @@ print("\nColumn-wise Sorted Array:")
 print(sorted_arr)
 ```
 ## Output
-```
-Original Array:
-[[9 3 7]
- [4 8 2]
- [6 1 5]]
 
-Column-wise Sorted Array:
-[[4 1 2]
- [6 3 5]
- [9 8 7]]
-```
+<img width="1597" height="667" alt="{A712BBC4-73E1-42C7-A7BC-2E9FD556412E}" src="https://github.com/user-attachments/assets/ecc9d137-a88b-4a7b-857d-743054701425" />
+
+
 ## Result
 Thus, the NumPy program successfully sorts the elements of each column of the given 2D array in ascending order using the np.sort() function with axis=0.
 
