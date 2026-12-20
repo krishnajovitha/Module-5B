@@ -27,8 +27,9 @@ indices = np.where(x >= y)
 print("Indices:", indices[0])
 ```
 ## Output
-```
-Indices: [1 2 3]
-```
+
+<img width="1571" height="532" alt="{68A1ABFF-6405-4821-BEC5-5DA69D91E785}" src="https://github.com/user-attachments/assets/e5f20c61-bdad-450d-ba9e-d70089d42f9d" />
+
+
 ## Result
 The indices where elements of array x are greater than or equal to the corresponding elements of array y are 1, 2, and 3.
