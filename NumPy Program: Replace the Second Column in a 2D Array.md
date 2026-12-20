@@ -30,17 +30,10 @@ arr = np.insert(arr, 1, new_col, axis=1)
 print("Updated Array:")
 print(arr)
 ```
-## Sample output 
-```
-Enter a 2D array: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
-Enter the new column: [10, 20, 30]
-```
+
 ## Output
-```
-Updated Array:
-[[ 1 10  3]
- [ 4 20  6]
- [ 7 30  9]]
-```
+
+<img width="1303" height="584" alt="{712A68C5-D529-41F1-B5AC-4332115E276A}" src="https://github.com/user-attachments/assets/f79e7163-b95d-44f2-9915-37fa5b6ed345" />
+
 ## Result
 Thus, the NumPy program to delete the second column and insert a new column at the same position in a 2D array is executed successfully.
