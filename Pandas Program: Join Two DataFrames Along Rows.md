@@ -45,14 +45,8 @@ result = pd.concat([df1, df2], axis=0)
 print(result)
 ```
 ## Output
-```
-      Name  Age  Marks
-0     John   20     85
-1    Alice   21     90
-2      Bob   22     78
-0    David   23     88
-1     Emma   20     92
-2  Charlie   21     80
-```
+
+<img width="1226" height="693" alt="{8DACB3B7-B760-4709-B199-FC4FFFEDF381}" src="https://github.com/user-attachments/assets/7df60831-b45b-4bc1-b10e-9875184c785c" />
+
 ## Result
 Two DataFrames are successfully concatenated row-wise using pd.concat() with axis=0 and stored in a new DataFrame named result.
